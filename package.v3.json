@@ -3,7 +3,7 @@
     "name": "DIAN115-Super",
     "description": "基于 DIAN115 SDK 网关的原生资源搜索、每日签到与 115 分享解锁助手（MoviePilot V3）。",
     "labels": "网盘,搜索",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/cloud.png",
     "author": "wuluxiao",
     "level": 1,
@@ -11,7 +11,8 @@
     "history": {
       "v1.0.0": "首个 V3 版本：迁移自 MADREEL 115 助手，改用 app.sdk 稳定接口。",
       "v1.1.0": "移除本地官方 SDK 依赖，改为通过 DIAN115 SDK 网关（HTTP）调用；新增网关地址、授权码与用户 OpenAPI Key 配置。",
-      "v1.1.1": "保存配置后在后台自动验证授权，详情页不再长时间停留在“待验证”。"
+      "v1.1.1": "保存配置后在后台自动验证授权，详情页不再长时间停留在“待验证”。",
+      "v1.1.2": "已签到时按成功处理；搜索结果正确识别已解锁资源；授权状态改为中文套餐与本地时间显示。"
     }
   }
 }
